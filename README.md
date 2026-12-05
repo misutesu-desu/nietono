@@ -128,6 +128,10 @@ removes them with Nietono and checks the result. CI runs it on a fresh GitHub
 runner. To run it locally, use `tests/sandbox/nietono.wsb`, which starts it
 inside Windows Sandbox.
 
+## Support
+
+Nietono is free. If it cleaned up after an uninstaller that left a mess, [sponsoring me on GitHub](https://github.com/sponsors/misutesu-desu) helps keep it going.
+
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
@@ -139,3 +143,5 @@ kaldırıcısını çalıştırır, bitmesini bekler, sonra geride kalan klasör
 defteri anahtarı, servis, zamanlanmış görev ve diğer izleri bulur. Silmeden önce
 listeyi görürsünüz. Silinen her şey yedek klasörüne gider ve yedi gün boyunca
 **More > Backups** ekranından geri yüklenebilir.
+
+Nietono ücretsiz. İşinize yaradıysa [GitHub Sponsors](https://github.com/sponsors/misutesu-desu) üzerinden destek olabilirsiniz.
